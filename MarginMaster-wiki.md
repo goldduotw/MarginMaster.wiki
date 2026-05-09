@@ -37,3 +37,5 @@ Compliance: Logic mapped to IRS Section 41 (Research & Experimentation) standard
 
 👨‍🔬 About the Author
 Developed at the intersection of Data Science and Tax Law. As a licensed Life/Health agent and Enrolled Agent (EA) candidate, I build tools where technical precision meets regulatory compliance.
+
+Read more about our data collection here: [[The Sensor Strategy]]
